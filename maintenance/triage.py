@@ -42,7 +42,7 @@ def parse(raw,signals):
     if obj.uncertainty_note!=NOTE:raise ValueError("uncertainty note mismatch")
     return obj.model_dump()
 async def gemini(prompt):
-    key=os.getenv("GEMINI_API_KEY"); model=os.getenv("GEMINI_MODEL","gemini-2.5-flash")
+    key=os.getenv("GEMINI_API_KEY"); model=os.getenv("GEMINI_MODEL","gemini-3.5-flash-lite")
     if not key:raise RuntimeError("offline")
     async with httpx.AsyncClient(timeout=12) as client:
         res=await client.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",headers={"x-goog-api-key":key},
