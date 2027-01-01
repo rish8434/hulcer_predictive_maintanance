@@ -1,0 +1,44 @@
+{
+  "checked_utc": "2027-01-01T16:03:35.761600+00:00",
+  "base_url": "https://halcer-maintenance-demo.onrender.com",
+  "configured_model_reported_by_candidate": "gemini-3.5-flash-lite",
+  "request_id": "ad6f91cad8264f33ba0f515af76b3c89",
+  "decision": "FLAG",
+  "model_version": "v2",
+  "llm_attempts": 1,
+  "generation_mode": "live_llm",
+  "maintenance_brief": {
+    "priority": "P2",
+    "summary": "The model identified vibration_rms_mm_s, motor_current_a, bearing_temp_c as local risk signals. Review these measurements before scheduling maintenance.",
+    "top_risk_signals": [
+      {
+        "feature": "vibration_rms_mm_s",
+        "observed_value": 8.699,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "motor_current_a",
+        "observed_value": 15.889,
+        "direction": "increases_risk"
+      },
+      {
+        "feature": "bearing_temp_c",
+        "observed_value": 75.779,
+        "direction": "increases_risk"
+      }
+    ],
+    "recommended_actions": [
+      "Inspect the asset at the next planned stop.",
+      "Review recent sensor and maintenance history.",
+      "Escalate to a technician for verification."
+    ],
+    "uncertainty_note": "Risk is advisory; failure labels may arrive up to 14 days later.",
+    "generation_mode": "live_llm"
+  },
+  "metrics_delta": {
+    "scored_count": 1,
+    "llm_tokens": 874,
+    "llm_fallback_count": 0
+  },
+  "per_call_token_count_if_isolated": 874
+}
