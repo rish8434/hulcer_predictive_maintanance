@@ -1,0 +1,21 @@
+{
+  "source": "Candidate-provided unittest terminal output, Windows laptop, Python 3.11, 2027-01-01",
+  "command": "python -m unittest discover -s tests -v",
+  "tests_run": 10,
+  "passed": 10,
+  "errors": 0,
+  "failures": 0,
+  "elapsed_seconds": 0.886,
+  "tests": {
+    "test_demo_isolated": "ok",
+    "test_llm_retry_and_pass": "ok",
+    "test_quarantine": "ok",
+    "test_rollback": "ok",
+    "test_contract_edges": "ok",
+    "test_csv_injection": "ok",
+    "test_drift": "ok",
+    "test_regression_gates": "ok",
+    "test_splits_leakage": "ok",
+    "test_threshold": "ok"
+  }
+}
