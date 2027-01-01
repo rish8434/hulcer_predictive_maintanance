@@ -1,0 +1,13 @@
+{
+  "request_id": "9b01601181cc4f94b697f397f22e7825",
+  "model_version": "v2",
+  "decision": "FLAG",
+  "latency_ms": 124.96656600001188,
+  "verdict": "HEALTHY",
+  "generation_mode": "fallback_template",
+  "event_id": "E05940",
+  "asset_id": "A134",
+  "timestamp": "2025-05-04T18:00:00Z",
+  "score": 0.7204232886246335,
+  "llm_attempts": 2
+}

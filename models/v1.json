@@ -1,0 +1,50 @@
+{
+  "model_version": "v1",
+  "git_sha": "uncommitted-local-build",
+  "feature_list": [
+    "asset_age_days",
+    "vibration_rms_mm_s",
+    "motor_current_a",
+    "bearing_temp_c",
+    "ambient_temp_c",
+    "runtime_hours_7d",
+    "pressure_bar",
+    "lube_days_since",
+    "alarm_count_24h",
+    "asset_type",
+    "shift",
+    "line_id"
+  ],
+  "row_count": 9000,
+  "timestamp": "2027-01-01T12:50:26.475073+00:00",
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "splits": {
+    "train": {
+      "rows": 9000,
+      "positives": 330,
+      "start": "2025-01-01T00:00:00Z",
+      "end": "2025-07-07T11:30:00Z"
+    },
+    "calibration": {
+      "rows": 2700,
+      "positives": 70,
+      "start": "2025-07-07T12:00:00Z",
+      "end": "2025-09-01T17:30:00Z"
+    },
+    "threshold": {
+      "rows": 2700,
+      "positives": 81,
+      "start": "2025-09-01T18:00:00Z",
+      "end": "2025-10-27T23:30:00Z"
+    },
+    "test": {
+      "rows": 3600,
+      "positives": 131,
+      "start": "2025-10-28T00:00:00Z",
+      "end": "2026-01-10T23:30:00Z"
+    }
+  },
+  "threshold": 0.06317252362104771,
+  "calibration": "platt_sigmoid"
+}

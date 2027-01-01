@@ -1,0 +1,70 @@
+{
+  "unit_change": {
+    "response": {
+      "request_id": "5b255948952c4a89988927c8ad3cf609",
+      "error_code": "SCHEMA_PIPELINE_FAULT",
+      "message": "Batch quarantined",
+      "retryable": false,
+      "diagnostics": {
+        "verdict": "SCHEMA_PIPELINE_FAULT",
+        "faults": {
+          "runtime_hours_7d": "missing required field",
+          "vibration_rms_mm_s": "suspected mm/s to in/s conversion",
+          "motor_current_a": "excess nulls"
+        },
+        "unseen_categories": {
+          "asset_type": 0,
+          "shift": 0,
+          "line_id": 0
+        },
+        "statistics": {}
+      },
+      "scored_rows": 0
+    },
+    "scored_count_unchanged": true,
+    "trace": {
+      "request_id": "5b255948952c4a89988927c8ad3cf609",
+      "model_version": "v2",
+      "decision": "QUARANTINE",
+      "latency_ms": 16.393447000041306,
+      "verdict": "SCHEMA_PIPELINE_FAULT",
+      "generation_mode": "none",
+      "faults": {
+        "runtime_hours_7d": "missing required field",
+        "vibration_rms_mm_s": "suspected mm/s to in/s conversion",
+        "motor_current_a": "excess nulls"
+      }
+    }
+  },
+  "llm_and_rollback": {
+    "invented_feature_retry": {
+      "request_id": "9b01601181cc4f94b697f397f22e7825",
+      "model_version": "v2",
+      "decision": "FLAG",
+      "latency_ms": 124.96656600001188,
+      "verdict": "HEALTHY",
+      "generation_mode": "fallback_template",
+      "event_id": "E05940",
+      "asset_id": "A134",
+      "timestamp": "2025-05-04T18:00:00Z",
+      "score": 0.7204232886246335,
+      "llm_attempts": 2
+    },
+    "timeout_fallback": {
+      "request_id": "73ef74d064cb49bebdbfa8b342983217",
+      "model_version": "v2",
+      "decision": "FLAG",
+      "latency_ms": 26.47794199992859,
+      "verdict": "HEALTHY",
+      "generation_mode": "fallback_template",
+      "event_id": "E05940",
+      "asset_id": "A134",
+      "timestamp": "2025-05-04T18:00:00Z",
+      "score": 0.7204232886246335,
+      "llm_attempts": 1
+    },
+    "before": "v2",
+    "after": "v1",
+    "scoring_version": "v1"
+  }
+}

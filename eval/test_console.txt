@@ -1,0 +1,33 @@
+test_demo_isolated (test_project.API.test_demo_isolated) ... HTTP Request: POST http://test/v1/demo/rollback?version=v1 "HTTP/1.1 200 OK"
+HTTP Request: GET http://test/v1/meta "HTTP/1.1 200 OK"
+HTTP Request: GET http://test/v1/meta "HTTP/1.1 200 OK"
+ok
+test_llm_retry_and_pass (test_project.API.test_llm_retry_and_pass) ... HTTP Request: GET http://test/v1/preset/high "HTTP/1.1 200 OK"
+HTTP Request: GET http://test/v1/preset/low "HTTP/1.1 200 OK"
+{"request_id": "91d71bd2c9c74323952d79763da76c3e", "model_version": "v2", "decision": "FLAG", "latency_ms": 132.0471249999855, "verdict": "HEALTHY", "generation_mode": "fallback_template", "event_id": "E05940", "asset_id": "A134", "timestamp": "2025-05-04T18:00:00Z", "score": 0.7204232886246335, "llm_attempts": 2}
+HTTP Request: POST http://test/v1/score "HTTP/1.1 200 OK"
+{"request_id": "bc2a70781e524adeb128d573973998cd", "model_version": "v2", "decision": "PASS", "latency_ms": 30.662099000096532, "verdict": "HEALTHY", "generation_mode": "none", "event_id": "E01022", "asset_id": "A030", "timestamp": "2025-01-22T07:00:00Z", "score": 0.0048449025916945145, "llm_attempts": 0}
+HTTP Request: POST http://test/v1/score "HTTP/1.1 200 OK"
+ok
+test_quarantine (test_project.API.test_quarantine) ... {"request_id": "2a3ee20fec8c4925bedcb51d5ceec26e", "model_version": "v2", "decision": "QUARANTINE", "latency_ms": 13.544637999984843, "verdict": "SCHEMA_PIPELINE_FAULT", "generation_mode": "none", "faults": {"runtime_hours_7d": "missing required field", "vibration_rms_mm_s": "suspected mm/s to in/s conversion", "motor_current_a": "excess nulls"}}
+HTTP Request: POST http://test/v1/score/batch "HTTP/1.1 422 Unprocessable Entity"
+ok
+test_rollback (test_project.API.test_rollback) ... HTTP Request: POST http://test/v1/admin/rollback "HTTP/1.1 403 Forbidden"
+{"request_id": "a9f5dec6ff15479e844793dcfa68f3d1", "model_version": "v1", "verdict": "ROLLBACK"}
+HTTP Request: POST http://test/v1/admin/rollback "HTTP/1.1 200 OK"
+HTTP Request: GET http://test/v1/meta "HTTP/1.1 200 OK"
+HTTP Request: GET http://test/v1/preset/high "HTTP/1.1 200 OK"
+{"request_id": "57b6c280e743444d9731be355ffc6a14", "model_version": "v1", "decision": "FLAG", "latency_ms": 22.14303900007053, "verdict": "HEALTHY", "generation_mode": "fallback_template", "event_id": "E05940", "asset_id": "A134", "timestamp": "2025-05-04T18:00:00Z", "score": 0.7708850705001007, "llm_attempts": 0}
+HTTP Request: POST http://test/v1/score "HTTP/1.1 200 OK"
+ok
+test_contract_edges (test_project.Integrity.test_contract_edges) ... ok
+test_csv_injection (test_project.Integrity.test_csv_injection) ... ok
+test_drift (test_project.Integrity.test_drift) ... ok
+test_regression_gates (test_project.Integrity.test_regression_gates) ... ok
+test_splits_leakage (test_project.Integrity.test_splits_leakage) ... ok
+test_threshold (test_project.Integrity.test_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.858s
+
+OK

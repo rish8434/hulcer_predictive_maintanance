@@ -1,0 +1,64 @@
+{
+  "v1": {
+    "cv_pr_auc": {
+      "0.1": 0.3123752224179192,
+      "1": 0.3101958356474297
+    },
+    "parameter": 0.1,
+    "pr_auc": 0.33696373784237954,
+    "roc_auc": 0.8087180017560114,
+    "brier_before": 0.11655441160024199,
+    "brier_after": 0.029736388456832106,
+    "threshold_brier_before": 0.0907481450284589,
+    "threshold_brier_after": 0.02483904406486905,
+    "precision": 0.18658892128279883,
+    "recall": 0.48854961832061067,
+    "f1": 0.270042194092827,
+    "bayes_threshold": 0.0625,
+    "empirical_threshold": 0.06317252362104771,
+    "parity_error": 2.0816681711721685e-17,
+    "test_cost": {
+      "empirical": 642000.0,
+      "bayes": 637000.0,
+      "0.50": 915500.0,
+      "none": 982500.0,
+      "all": 1734500.0
+    }
+  },
+  "v2": {
+    "cv_pr_auc": {
+      "60": 0.2763312038613468,
+      "100": 0.26484846075276003
+    },
+    "parameter": 60,
+    "pr_auc": 0.29963824045740084,
+    "roc_auc": 0.755912234645354,
+    "brier_before": 0.029452220993096318,
+    "brier_after": 0.029959809203453393,
+    "threshold_brier_before": 0.02457410010818279,
+    "threshold_brier_after": 0.025068948570236883,
+    "precision": 0.17721518987341772,
+    "recall": 0.42748091603053434,
+    "f1": 0.2505592841163311,
+    "bayes_threshold": 0.0625,
+    "empirical_threshold": 0.05308118221456686,
+    "parity_error": 0.0,
+    "test_cost": {
+      "empirical": 692500.0,
+      "bayes": 683500.0,
+      "0.50": 909000.0,
+      "none": 982500.0,
+      "all": 1734500.0
+    }
+  },
+  "leakage_demo": {
+    "test_pr_auc": 1.0,
+    "warning": "INVALID for deployment: intentional post-event leakage demonstration"
+  },
+  "dataset": {
+    "rows": 18000,
+    "positive_rate": 0.034,
+    "seed": 73,
+    "evaluated_utc": "2027-01-01T12:50:28.054391+00:00"
+  }
+}

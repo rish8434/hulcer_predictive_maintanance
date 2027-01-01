@@ -1,0 +1,13 @@
+{
+  "concurrency": 30,
+  "requests": 30,
+  "throughput_per_second": 165.440482472074,
+  "p50_ms": 174.63562049999837,
+  "p95_ms": 178.02552375004552,
+  "p99_ms": 178.35569527995517,
+  "errors": 0,
+  "event_loop_heartbeat_ticks": 6,
+  "event_loop_max_jitter_ms": 77.42414400001053,
+  "slo_pass": true,
+  "method": "HTTP ASGI transport; real FastAPI handlers, 10 high and 20 low preset requests, mocked LLM, local machine"
+}
