@@ -1,0 +1,20 @@
+{
+  "checked_utc": "2027-01-01T15:33:38.863500+00:00",
+  "base_url": "https://halcer-maintenance-demo.onrender.com",
+  "deployed_code_commit": "954625e61aa99fdcdd883fc65a1cd07b9b6acee2",
+  "no_login_checks": {
+    "/": 200,
+    "/healthz": 200,
+    "/v1/meta": 200,
+    "/v1/metrics": 200,
+    "/docs": 200,
+    "low_preset": "PASS",
+    "high_preset": "FLAG with fallback_template",
+    "unit_change": "422 SCHEMA_PIPELINE_FAULT, zero rows scored",
+    "demo_rollback": "v1 in same session, v2 in separate session, restore v2 succeeded",
+    "unauthorized_admin_rollback": 403
+  },
+  "admin_token_configuration": "Render confirmed environment update deploy succeeded; token not recorded",
+  "live_gemini": "not configured; fallback is active",
+  "ci_run": "https://github.com/rish8434/hulcer_predictive_maintanance/actions/runs/53158523233"
+}
